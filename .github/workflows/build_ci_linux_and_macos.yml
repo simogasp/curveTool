@@ -29,7 +29,7 @@ jobs:
       run: pip install gcovr
 
     - name: Install Linux dependencies with caching
-      uses: awalsh128/cache-apt-pkgs-action@latest
+      uses: awalsh128/cache-apt-pkgs-action@v2.0.4
       if: runner.os == 'Linux'
       with:
           # put your list of apt packages here for the dependencies you need
